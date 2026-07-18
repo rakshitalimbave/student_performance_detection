@@ -110,24 +110,15 @@ http://127.0.0.1:5000
 
 ---
 
-# 📸 Screenshots
+## 📸 Screenshots
 
-## 🏠 Home Page
-```
-i<img width="510" height="401" alt="home page" src="https://github.com/user-attachments/assets/1b7afa67-18e0-4619-b5a9-8a0d104af4cb" />
+### 🏠 Home Page
 
-```
+![Home Page](images/home_page.png)
 
----
+### 📊 Prediction Result
 
-## 📈 Prediction Result
-```
-<img width="442" height="396" alt="result page" src="https://github.com/user-attachments/assets/146327c4-c900-4e89-b511-16ef222dfef6" />
-
-```
-
----
-
+![Prediction Result](images/result_page.png)
 
 
 ## 📈 Future Improvements
