@@ -114,11 +114,11 @@ http://127.0.0.1:5000
 
 ### 🏠 Home Page
 
-![Home Page](images/home_page.png)
+![Home Page](images/home page.png)
 
 ### 📊 Prediction Result
 
-![Prediction Result](images/result_page.png)
+![Prediction Result](images/result page.png)
 
 
 ## 📈 Future Improvements
